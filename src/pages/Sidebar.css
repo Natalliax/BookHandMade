@@ -1,0 +1,66 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px; /* спрятано */
+  width: 260px;
+  height: 100vh;
+  background: #fff;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  left: 0; /* выдвигается */
+}
+
+.burger-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+.header {
+margin-top: 60px;  
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avatar {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.username {
+  font-weight: bold;
+  font-size: 16px;
+  color: black;
+}
+.menu a {
+  display: block;
+  margin: 12px 0;
+  color: #333;
+  text-decoration: none;
+}
+.footer button {
+  background-color: #D8A7B1;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
